@@ -1,0 +1,26 @@
+# SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Secrets and environment variables
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Test files
+app_test.py
+app_first_launch_test.py
+app_integrated_test.py
+
+# Backup and development files
+README_before_review.md
+app_before_final.py
+database_init.py
