@@ -123,6 +123,14 @@ st.set_page_config(
     layout="wide"
 )
 
+if not st.user.is_logged_in:
+    st.title("🌿 地域環境マッチングAI")
+    st.write("ご利用にはGoogleログインが必要です。")
+    st.button("Googleでログイン", on_click=st.login)
+    st.stop()
+
+st.sidebar.button("ログアウト", on_click=st.logout)
+
 st.title("🌿 地域環境マッチングAI")
 st.write("あなたに合った地域環境を見つけるアプリです。")
 st.caption("※登録されているサンプル施設は、動作確認用の架空データです。実在する施設ではありません。")
